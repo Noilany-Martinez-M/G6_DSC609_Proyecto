@@ -1,0 +1,719 @@
+[
+  {
+    "codigo": "P-001",
+    "nombre": "Estación Central",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.091637,
+        9.917021
+      ]
+    },
+    "rutas": [
+      "R-001",
+      "R-002"
+    ]
+  },
+  {
+    "codigo": "P-002",
+    "nombre": "Terminal Norte",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.099174,
+        9.930064
+      ]
+    },
+    "rutas": [
+      "R-002"
+    ]
+  },
+  {
+    "codigo": "P-003",
+    "nombre": "Parada Municipal",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.093756,
+        9.936844
+      ]
+    },
+    "rutas": [
+      "R-003"
+    ]
+  },
+  {
+    "codigo": "P-004",
+    "nombre": "Terminal Regional",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.097177,
+        9.942081
+      ]
+    },
+    "rutas": [
+      "R-004",
+      "R-005"
+    ]
+  },
+  {
+    "codigo": "P-005",
+    "nombre": "Estación del Mercado",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.115599,
+        9.999627
+      ]
+    },
+    "rutas": [
+      "R-005"
+    ]
+  },
+  {
+    "codigo": "P-006",
+    "nombre": "Estación Central 6",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.914828,
+        9.850001
+      ]
+    },
+    "rutas": [
+      "R-006"
+    ]
+  },
+  {
+    "codigo": "P-007",
+    "nombre": "Terminal Norte 7",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.076152,
+        9.926702
+      ]
+    },
+    "rutas": [
+      "R-007",
+      "R-008"
+    ]
+  },
+  {
+    "codigo": "P-008",
+    "nombre": "Parada Municipal 8",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.082762,
+        9.941649
+      ]
+    },
+    "rutas": [
+      "R-008"
+    ]
+  },
+  {
+    "codigo": "P-009",
+    "nombre": "Terminal Regional 9",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.229563,
+        10.027746
+      ]
+    },
+    "rutas": [
+      "R-009"
+    ]
+  },
+  {
+    "codigo": "P-010",
+    "nombre": "Estación del Mercado 10",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.11045,
+        9.980594
+      ]
+    },
+    "rutas": [
+      "R-010",
+      "R-011"
+    ]
+  },
+  {
+    "codigo": "P-011",
+    "nombre": "Estación Central 11",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.920838,
+        9.877832
+      ]
+    },
+    "rutas": [
+      "R-011"
+    ]
+  },
+  {
+    "codigo": "P-012",
+    "nombre": "Terminal Norte 12",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.102475,
+        9.94775
+      ]
+    },
+    "rutas": [
+      "R-012"
+    ]
+  },
+  {
+    "codigo": "P-013",
+    "nombre": "Parada Municipal 13",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.102846,
+        9.932807
+      ]
+    },
+    "rutas": [
+      "R-013",
+      "R-014"
+    ]
+  },
+  {
+    "codigo": "P-014",
+    "nombre": "Terminal Regional 14",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.101789,
+        9.929681
+      ]
+    },
+    "rutas": [
+      "R-014"
+    ]
+  },
+  {
+    "codigo": "P-015",
+    "nombre": "Estación del Mercado 15",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.108019,
+        10.013405
+      ]
+    },
+    "rutas": [
+      "R-015"
+    ]
+  },
+  {
+    "codigo": "P-016",
+    "nombre": "Estación Central 16",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.219612,
+        10.013785
+      ]
+    },
+    "rutas": [
+      "R-016",
+      "R-017"
+    ]
+  },
+  {
+    "codigo": "P-017",
+    "nombre": "Terminal Norte 17",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.919958,
+        9.860349
+      ]
+    },
+    "rutas": [
+      "R-017"
+    ]
+  },
+  {
+    "codigo": "P-018",
+    "nombre": "Parada Municipal 18",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.091509,
+        9.919024
+      ]
+    },
+    "rutas": [
+      "R-018"
+    ]
+  },
+  {
+    "codigo": "P-019",
+    "nombre": "Terminal Regional 19",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.107916,
+        9.991136
+      ]
+    },
+    "rutas": [
+      "R-019",
+      "R-020"
+    ]
+  },
+  {
+    "codigo": "P-020",
+    "nombre": "Estación del Mercado 20",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.22643,
+        10.008212
+      ]
+    },
+    "rutas": [
+      "R-020"
+    ]
+  },
+  {
+    "codigo": "P-021",
+    "nombre": "Estación Central 21",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.093365,
+        9.936727
+      ]
+    },
+    "rutas": [
+      "R-001"
+    ]
+  },
+  {
+    "codigo": "P-022",
+    "nombre": "Terminal Norte 22",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.107149,
+        9.951977
+      ]
+    },
+    "rutas": [
+      "R-002",
+      "R-003"
+    ]
+  },
+  {
+    "codigo": "P-023",
+    "nombre": "Parada Municipal 23",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.08025,
+        9.937281
+      ]
+    },
+    "rutas": [
+      "R-003"
+    ]
+  },
+  {
+    "codigo": "P-024",
+    "nombre": "Terminal Regional 24",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.092816,
+        9.921757
+      ]
+    },
+    "rutas": [
+      "R-004"
+    ]
+  },
+  {
+    "codigo": "P-025",
+    "nombre": "Estación del Mercado 25",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.109413,
+        9.983434
+      ]
+    },
+    "rutas": [
+      "R-005",
+      "R-006"
+    ]
+  },
+  {
+    "codigo": "P-026",
+    "nombre": "Estación Central 26",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.909122,
+        9.847923
+      ]
+    },
+    "rutas": [
+      "R-006"
+    ]
+  },
+  {
+    "codigo": "P-027",
+    "nombre": "Terminal Norte 27",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.099289,
+        9.935119
+      ]
+    },
+    "rutas": [
+      "R-007"
+    ]
+  },
+  {
+    "codigo": "P-028",
+    "nombre": "Parada Municipal 28",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.074409,
+        9.926685
+      ]
+    },
+    "rutas": [
+      "R-008",
+      "R-009"
+    ]
+  },
+  {
+    "codigo": "P-029",
+    "nombre": "Terminal Regional 29",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.2214,
+        9.999558
+      ]
+    },
+    "rutas": [
+      "R-009"
+    ]
+  },
+  {
+    "codigo": "P-030",
+    "nombre": "Estación del Mercado 30",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.130816,
+        10.00431
+      ]
+    },
+    "rutas": [
+      "R-010"
+    ]
+  },
+  {
+    "codigo": "P-031",
+    "nombre": "Estación Central 31",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.916696,
+        9.848397
+      ]
+    },
+    "rutas": [
+      "R-011",
+      "R-012"
+    ]
+  },
+  {
+    "codigo": "P-032",
+    "nombre": "Terminal Norte 32",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.106601,
+        9.936638
+      ]
+    },
+    "rutas": [
+      "R-012"
+    ]
+  },
+  {
+    "codigo": "P-033",
+    "nombre": "Parada Municipal 33",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.083246,
+        9.925352
+      ]
+    },
+    "rutas": [
+      "R-013"
+    ]
+  },
+  {
+    "codigo": "P-034",
+    "nombre": "Terminal Regional 34",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.096708,
+        9.922956
+      ]
+    },
+    "rutas": [
+      "R-014",
+      "R-015"
+    ]
+  },
+  {
+    "codigo": "P-035",
+    "nombre": "Estación del Mercado 35",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.130951,
+        9.988385
+      ]
+    },
+    "rutas": [
+      "R-015"
+    ]
+  },
+  {
+    "codigo": "P-036",
+    "nombre": "Estación Central 36",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.226492,
+        10.01597
+      ]
+    },
+    "rutas": [
+      "R-016"
+    ]
+  },
+  {
+    "codigo": "P-037",
+    "nombre": "Terminal Norte 37",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.928636,
+        9.861129
+      ]
+    },
+    "rutas": [
+      "R-017",
+      "R-018"
+    ]
+  },
+  {
+    "codigo": "P-038",
+    "nombre": "Parada Municipal 38",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.106604,
+        9.942925
+      ]
+    },
+    "rutas": [
+      "R-018"
+    ]
+  },
+  {
+    "codigo": "P-039",
+    "nombre": "Terminal Regional 39",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.124647,
+        10.016093
+      ]
+    },
+    "rutas": [
+      "R-019"
+    ]
+  },
+  {
+    "codigo": "P-040",
+    "nombre": "Estación del Mercado 40",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.197036,
+        10.011496
+      ]
+    },
+    "rutas": [
+      "R-020",
+      "R-001"
+    ]
+  },
+  {
+    "codigo": "P-041",
+    "nombre": "Estación Central 41",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.098255,
+        9.950098
+      ]
+    },
+    "rutas": [
+      "R-001"
+    ]
+  },
+  {
+    "codigo": "P-042",
+    "nombre": "Terminal Norte 42",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.091547,
+        9.932168
+      ]
+    },
+    "rutas": [
+      "R-002"
+    ]
+  },
+  {
+    "codigo": "P-043",
+    "nombre": "Parada Municipal 43",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.103944,
+        9.948411
+      ]
+    },
+    "rutas": [
+      "R-003",
+      "R-004"
+    ]
+  },
+  {
+    "codigo": "P-044",
+    "nombre": "Terminal Regional 44",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.079183,
+        9.942751
+      ]
+    },
+    "rutas": [
+      "R-004"
+    ]
+  },
+  {
+    "codigo": "P-045",
+    "nombre": "Estación del Mercado 45",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.112313,
+        9.9931
+      ]
+    },
+    "rutas": [
+      "R-005"
+    ]
+  },
+  {
+    "codigo": "P-046",
+    "nombre": "Estación Central 46",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -83.903211,
+        9.878293
+      ]
+    },
+    "rutas": [
+      "R-006",
+      "R-007"
+    ]
+  },
+  {
+    "codigo": "P-047",
+    "nombre": "Terminal Norte 47",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.09555,
+        9.928943
+      ]
+    },
+    "rutas": [
+      "R-007"
+    ]
+  },
+  {
+    "codigo": "P-048",
+    "nombre": "Parada Municipal 48",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.094666,
+        9.93397
+      ]
+    },
+    "rutas": [
+      "R-008"
+    ]
+  },
+  {
+    "codigo": "P-049",
+    "nombre": "Terminal Regional 49",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.222391,
+        10.019525
+      ]
+    },
+    "rutas": [
+      "R-009",
+      "R-010"
+    ]
+  },
+  {
+    "codigo": "P-050",
+    "nombre": "Estación del Mercado 50",
+    "ubicacion": {
+      "type": "Point",
+      "coordinates": [
+        -84.128656,
+        9.994677
+      ]
+    },
+    "rutas": [
+      "R-010"
+    ]
+  }
+]

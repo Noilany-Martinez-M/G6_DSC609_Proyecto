@@ -1,0 +1,162 @@
+[
+  {
+    "codigo": "R-001",
+    "nombre": "San José - Heredia",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Heredia",
+    "activa": false
+  },
+  {
+    "codigo": "R-002",
+    "nombre": "San José - Alajuela",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Alajuela",
+    "activa": true
+  },
+  {
+    "codigo": "R-003",
+    "nombre": "San José - Cartago",
+    "tipoTransporte": "tren",
+    "origen": "San José",
+    "destino": "Cartago",
+    "activa": true
+  },
+  {
+    "codigo": "R-004",
+    "nombre": "San José - Desamparados",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Desamparados",
+    "activa": true
+  },
+  {
+    "codigo": "R-005",
+    "nombre": "Heredia - Alajuela",
+    "tipoTransporte": "bus",
+    "origen": "Heredia",
+    "destino": "Alajuela",
+    "activa": true
+  },
+  {
+    "codigo": "R-006",
+    "nombre": "Cartago - Tres Ríos",
+    "tipoTransporte": "bus",
+    "origen": "Cartago",
+    "destino": "Tres Ríos",
+    "activa": true
+  },
+  {
+    "codigo": "R-007",
+    "nombre": "San José - Tibás",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Tibás",
+    "activa": true
+  },
+  {
+    "codigo": "R-008",
+    "nombre": "San José - Moravia",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Moravia",
+    "activa": true
+  },
+  {
+    "codigo": "R-009",
+    "nombre": "Alajuela - Grecia",
+    "tipoTransporte": "bus",
+    "origen": "Alajuela",
+    "destino": "Grecia",
+    "activa": true
+  },
+  {
+    "codigo": "R-010",
+    "nombre": "Heredia - Barva",
+    "tipoTransporte": "bus",
+    "origen": "Heredia",
+    "destino": "Barva",
+    "activa": true
+  },
+  {
+    "codigo": "R-011",
+    "nombre": "Cartago - Paraíso",
+    "tipoTransporte": "tren",
+    "origen": "Cartago",
+    "destino": "Paraíso",
+    "activa": true
+  },
+  {
+    "codigo": "R-012",
+    "nombre": "San José - Pavas",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Pavas",
+    "activa": true
+  },
+  {
+    "codigo": "R-013",
+    "nombre": "San José - Escazú",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Escazú",
+    "activa": true
+  },
+  {
+    "codigo": "R-014",
+    "nombre": "San José - Curridabat",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Curridabat",
+    "activa": false
+  },
+  {
+    "codigo": "R-015",
+    "nombre": "Heredia - Santo Domingo",
+    "tipoTransporte": "bus",
+    "origen": "Heredia",
+    "destino": "Santo Domingo",
+    "activa": true
+  },
+  {
+    "codigo": "R-016",
+    "nombre": "Alajuela - Atenas",
+    "tipoTransporte": "bus",
+    "origen": "Alajuela",
+    "destino": "Atenas",
+    "activa": true
+  },
+  {
+    "codigo": "R-017",
+    "nombre": "Cartago - Oreamuno",
+    "tipoTransporte": "bus",
+    "origen": "Cartago",
+    "destino": "Oreamuno",
+    "activa": true
+  },
+  {
+    "codigo": "R-018",
+    "nombre": "San José - Guadalupe",
+    "tipoTransporte": "bus",
+    "origen": "San José",
+    "destino": "Guadalupe",
+    "activa": true
+  },
+  {
+    "codigo": "R-019",
+    "nombre": "Heredia - San Rafael",
+    "tipoTransporte": "bus",
+    "origen": "Heredia",
+    "destino": "San Rafael",
+    "activa": true
+  },
+  {
+    "codigo": "R-020",
+    "nombre": "Alajuela - San Ramón",
+    "tipoTransporte": "bus",
+    "origen": "Alajuela",
+    "destino": "San Ramón",
+    "activa": true
+  }
+]
